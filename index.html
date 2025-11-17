@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Mame Thierno DIEYE</title>
+
+    <!-- FONT -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap">
+
+    <style>
+        :root{
+            --bg:#eef2f7;
+            --card:#ffffff;
+            --text:#1a1a1a;
+            --muted:#6f6f6f;
+            --accent:#2962ff;
+            --radius:16px;
+            --shadow:0 4px 20px rgba(0,0,0,0.06);
+            --maxw:1100px;
+        }
+
+        body{
+            margin:0;
+            background:var(--bg);
+            font-family:'Poppins',sans-serif;
+            color:var(--text);
+        }
+
+        /* ===================== */
+        /*   HEADER OBLIGATOIRE  */
+        /* ===================== */
+        .site-header{
+            background:white;
+            box-shadow:var(--shadow);
+            position:sticky;
+            top:0;
+            z-index:10;
+        }
+        .site-header .container{
+            max-width:var(--maxw);
+            margin:auto;
+            padding:18px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+        .logo{
+            font-size:1.6rem;
+            font-weight:600;
+        }
+        nav a{
+            margin-left:20px;
+            text-decoration:none;
+            color:var(--text);
+            font-weight:500;
+        }
+        nav a:hover{
+            color:var(--accent);
+        }
+
+        /* GLOBAL */
+        .section{
+            max-width:var(--maxw);
+            margin:50px auto;
+            padding:20px;
+        }
+
+        h2{
+            font-size:2rem;
+            margin-bottom:15px;
+        }
+
+        /* HERO */
+        .hero-card{
+            display:flex;
+            gap:30px;
+            background:white;
+            padding:40px;
+            border-radius:var(--radius);
+            box-shadow:var(--shadow);
+            align-items:center;
+        }
+        .hero-card img{
+            width:170px;
+            height:170px;
+            border-radius:50%;
+            object-fit:cover;
+            border:4px solid #dde7ff;
+        }
+
+        .btn{
+            padding:12px 20px;
+            border-radius:var(--radius);
+            text-decoration:none;
+            background:var(--accent);
+            color:white;
+            font-weight:500;
+        }
+        .btn-outline{
+            border:2px solid var(--accent);
+            background:transparent;
+            color:var(--accent);
+            margin-left:10px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:var(--radius);
+            box-shadow:var(--shadow);
+            margin-bottom:20px;
+        }
+
+        /* INFO LIGNES */
+        .info-line{
+            display:flex;
+            align-items:center;
+            gap:12px;
+            margin-bottom:10px;
+        }
+        .info-line img{
+            width:22px;
+        }
+
+        /* SECTION COMPÉTENCES */
+        .competence-grid{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap:25px;
+            margin-top:25px;
+        }
+
+        .skill-card{
+            padding:25px;
+            border-radius:16px;
+            background:white;
+            box-shadow:0 4px 20px rgba(0,0,0,0.08);
+            border-left:8px solid var(--accent);
+        }
+
+        .skill-tech  { border-left-color:#2962ff; }
+        .skill-soft  { border-left-color:#2e7d32; }
+        .skill-lang  { border-left-color:#ff8f00; }
+
+        .skill-card h3{
+            margin-bottom:15px;
+            font-size:1.4rem;
+        }
+
+        .skill-item{
+            display:block;
+            margin-bottom:20px;
+        }
+
+        .skill-item img{
+            width:26px;
+            vertical-align:middle;
+            margin-right:10px;
+        }
+
+        .bar{
+            width:100%;
+            height:8px;
+            background:#e4e4e4;
+            border-radius:50px;
+            margin-top:6px;
+        }
+        .bar div{
+            height:100%;
+            background:var(--accent);
+            border-radius:50px;
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            color:var(--muted);
+        }
+
+        /* CONTACT FORM */
+        label{
+            font-weight:600;
+            display:block;
+            margin-top:10px;
+        }
+        input, textarea{
+            width:100%;
+            padding:12px;
+            border-radius:10px;
+            border:1px solid #ccc;
+        }
+        .form-msg{
+            margin-top:12px;
+            font-weight:600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!--   HEADER OBLIGATOIRE      -->
+    <!-- ========================= -->
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Mame Thierno DIEYE</h1>
+            <nav class="main-nav">
+                <a href="#accueil">Accueil</a>
+                <a href="#apropos">À propos</a>
+                <a href="#projets">Projets</a>
+                <a href="#competences">Compétences</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="section">
+        <div class="hero-card">
+            <img src="49976.jpg" alt="Photo de profil">
+
+            <div>
+                <h2>Mame Thierno DIEYE</h2>
+                <p>Doctorant en sciences animales — Université Laval.  
+                Spécialiste en bien-être animal, systèmes d’élevage innovants, émissions de GES et naturalisation des bâtiments.</p>
+
+                <a class="btn" href="#apropos">En savoir plus</a>
+                <a class="btn btn-outline" href="#contact">Me contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos" class="section">
+        <h2>À propos</h2>
+
+        <div class="card">
+            <p>
+                Ingénieur agronome spécialisé en Productions Animales (ENSA) et titulaire d’un Master international en Systèmes d’Élevage (Institut Agro Montpellier), je poursuis un doctorat à l’Université Laval. Mon expertise en systèmes d’élevage me permet de combiner connaissances techniques et recherche pour développer des solutions concrètes et durables pour les filières animales.
+            </p>
+
+            <div class="info-line">
+                <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png">
+                <span><a href="mailto:mamethiernodieye94@gmail.com">mamethiernodieye94@gmail.com</a></span>
+            </div>
+
+            <div class="info-line">
+                <img src="https://cdn-icons-png.flaticon.com/512/126/126509.png">
+                <span>(+221) 77 171 17 16 / Whatsapp</span>
+            </div>
+
+            <div class="info-line">
+                <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png">
+                <span><a href="https://www.linkedin.com/in/mame-thierno-dieye">LinkedIn</a></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section">
+        <h2>Projets</h2>
+
+        <div class="card">
+            <h3>Projet de doctorat — Université Laval</h3>
+            <p>Systèmes de logement libre circulation sous toiture solaire pour vaches laitières.</p>
+        </div>
+
+        <div class="card">
+            <h3>Étude sur le pastoralisme — Agro Montpellier</h3>
+            <p>Création de ressources pédagogiques pour les formations en Afrique de l’Ouest.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mémoire de fin d’etude — Ecole Nationale Superieure d'Agriculture</h3>
+            <p>Test des effets de l’Acide Guanidino Acétique (AGA) sur les performances zootechniques des poulets de chairs.</p>
+        </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="section">
+        <h2>Compétences</h2>
+
+        <div class="competence-grid">
+
+            <!-- TECHNIQUES -->
+            <div class="skill-card skill-tech">
+                <h3>Compétences techniques</h3>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/993/993928.png">
+                    Analyse de données — R
+                    <div class="bar"><div style="width:90%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/724/724954.png">
+                    Word, Excel, PowerPoint
+                    <div class="bar"><div style="width:95%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+                    QGIS (débutant)
+                    <div class="bar"><div style="width:50%"></div></div>
+                </div>
+            </div>
+
+            <!-- SOFT SKILLS -->
+            <div class="skill-card skill-soft">
+                <h3>Soft Skills</h3>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png">
+                    Travail en équipe
+                    <div class="bar"><div style="width:95%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+                    Autonomie
+                    <div class="bar"><div style="width:90%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2942/2942935.png">
+                    Rigueur
+                    <div class="bar"><div style="width:92%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4421/4421739.png">
+                    Adaptabilité
+                    <div class="bar"><div style="width:88%"></div></div>
+                </div>
+            </div>
+
+            <!-- LANGUES -->
+            <div class="skill-card skill-lang">
+                <h3>Langues</h3>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png">
+                    Français (bilingue)
+                    <div class="bar"><div style="width:100%"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/197/197374.png">
+                    Anglais — B1 (TOEIC 630)
+                    <div class="bar"><div style="width:70%"></div></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+
+        <div class="card">
+            <form id="contactForm">
+                <label for="name">Nom complet</label>
+                <input id="name">
+
+                <label for="email">Email</label>
+                <input id="email" type="email">
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5"></textarea>
+
+                <button class="btn" type="submit">Envoyer</button>
+                <p class="form-msg" id="formMsg"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        © <span id="year"></span> Mame Thierno DIEYE
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function(e){
+            e.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let message = document.getElementById("message").value.trim();
+            let msg = document.getElementById("formMsg");
+
+            if(name.length < 2){
+                msg.textContent = "Nom invalide.";
+                msg.style.color="crimson";
+                return;
+            }
+            if(!/^[^@]+@[^@]+\.[^@]+$/.test(email)){
+                msg.textContent = "Email invalide.";
+                msg.style.color="crimson";
+                return;
+            }
+            if(message.length < 10){
+                msg.textContent = "Message trop court.";
+                msg.style.color="crimson";
+                return;
+            }
+
+            msg.textContent = "Message envoyé !";
+            msg.style.color = "green";
+            form.reset();
+        });
+    </script>
+</body>
+</html>
